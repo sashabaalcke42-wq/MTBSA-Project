@@ -1,12 +1,30 @@
 {
- "generated": "2026-11-30T08:01:05+10:30",
- "generated_text": "Monday 30 November 2026, 8:01 AM",
+ "generated": "2026-12-01T08:01:05+10:30",
+ "generated_text": "Tuesday 1 December 2026, 8:01 AM",
  "checked": {
   "links": 82,
   "blocked": 3,
   "races": 29,
   "gear": 20
  },
- "suggestions": [],
+ "suggestions": [
+  {
+   "id": "link_broken-9b4c9e5e4698",
+   "kind": "link_broken",
+   "group": "links",
+   "title": "Broken link: https://www.giant-bicycles.com/au/talon-2-2027",
+   "detail": "It didn't work today (the site didn't answer). It's used in gear.csv. Paste a working link to swap it in, or Dismiss if it's just having a bad day.",
+   "url": "https://www.giant-bicycles.com/au/talon-2-2027",
+   "change": {
+    "op": "replace_text",
+    "files": [
+     "gear.csv"
+    ],
+    "from": "https://www.giant-bicycles.com/au/talon-2-2027",
+    "to": "",
+    "ask": "url"
+   }
+  }
+ ],
  "auto_fixed": []
 }
