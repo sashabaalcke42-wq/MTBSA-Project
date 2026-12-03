@@ -1,12 +1,31 @@
 {
- "generated": "2026-12-03T08:01:09+10:30",
- "generated_text": "Thursday 3 December 2026, 8:01 AM",
+ "generated": "2026-12-04T07:38:27+10:30",
+ "generated_text": "Friday 4 December 2026, 7:38 AM",
  "checked": {
   "links": 82,
   "blocked": 3,
   "races": 29,
   "gear": 20
  },
- "suggestions": [],
+ "suggestions": [
+  {
+   "id": "link_broken-9acd82d607f6",
+   "kind": "link_broken",
+   "group": "links",
+   "title": "Broken link: https://insideline.com.au/",
+   "detail": "It didn't work today (the site didn't answer). It's used in links.html, races.csv. Paste a working link to swap it in, or Dismiss if it's just having a bad day.",
+   "url": "https://insideline.com.au/",
+   "change": {
+    "op": "replace_text",
+    "files": [
+     "links.html",
+     "races.csv"
+    ],
+    "from": "https://insideline.com.au/",
+    "to": "",
+    "ask": "url"
+   }
+  }
+ ],
  "auto_fixed": []
 }
