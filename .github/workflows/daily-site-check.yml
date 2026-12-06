@@ -14,6 +14,9 @@
 # That part needs the ALERTS_TOKEN secret (see "Race alerts" in README.md),
 # and quietly does nothing until it's there.
 #
+# Last, it makes a new Instagram/Facebook post for the day (daily_post.py),
+# even when nothing changed. It shows up at the top of the dashboard's Posts tab.
+#
 # It's free: it only uses GitHub's built-in Actions and the free GITHUB_TOKEN.
 #
 # Why two times? GitHub runs schedules in UTC, and Adelaide moves between
@@ -109,14 +112,21 @@ jobs:
           pip install --quiet --disable-pip-version-check pywebpush==2.5.0
           python3 .github/site-check/alerts.py --state data/alerts-sent.json
 
+      - name: Make today's post
+        # Runs even if the check above had a problem, so there's always a post.
+        if: ${{ !cancelled() && steps.check.outputs.skipped != 'true' }}
+        continue-on-error: true
+        run: python3 .github/site-check/daily_post.py --state data/daily-posts.json
+
       - name: Save results for the dashboard
-        if: steps.check.outputs.skipped != 'true'
+        if: ${{ !cancelled() && steps.check.outputs.skipped != 'true' }}
         run: |
           cd data
           git config user.name "MTB SA site check"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results.json decisions.json
           [ ! -f alerts-sent.json ] || git add alerts-sent.json
+          [ ! -f daily-posts.json ] || git add daily-posts.json
           # [CF-Pages-Skip] stops Cloudflare Pages building this branch.
           git commit -qm "[CF-Pages-Skip] Daily site check results" || { echo "No changes"; exit 0; }
           for i in 1 2 3 4; do
