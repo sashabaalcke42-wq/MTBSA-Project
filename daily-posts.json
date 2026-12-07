@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "topic": "promo-racing",
+   "type": "promo",
+   "kicker": "Thinking about racing?",
+   "title": "Racing isn't just for pros",
+   "body": "Race types, licences, how entering works and what to bring, in plain English.",
+   "caption": "Ever wanted to try a race? 🏁\n\nOur New to racing guide explains race types, licences, entering and what to bring, for riders and parents.\n\n🔗 mtbsa.com.au/new-to-racing (link in bio)\n\n#mtbsa #mountainbike #mtb #adelaide #southaustralia #adelaidehills #mtblife",
+   "date": "2026-12-08",
+   "id": "daily-2026-12-08"
+  },
+  {
    "topic": "entries-soon",
    "type": "list",
    "kicker": "Entries open Wed 9 Dec",
