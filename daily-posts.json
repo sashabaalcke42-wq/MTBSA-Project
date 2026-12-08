@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "topic": "entries-open",
+   "type": "list",
+   "kicker": "Entries open today",
+   "title": "Entries open today",
+   "items": [
+    {
+     "date": "17–21 Mar",
+     "name": "MTB National Championships",
+     "where": "Glenorchy, Tasmania",
+     "level": "National"
+    }
+   ],
+   "more": 0,
+   "caption": "Entries are open from today 📝\n\n📝 MTB National Championships (17–21 Mar)\n\nEntry links on mtbsa.com.au (link in bio). Turn on race alerts there and we'll tell you next time.\n\n#mtbsa #mountainbike #mtb #adelaide #southaustralia #adelaidehills #mtblife",
+   "date": "2026-12-09",
+   "id": "daily-2026-12-09"
+  },
+  {
    "topic": "promo-racing",
    "type": "promo",
    "kicker": "Thinking about racing?",
