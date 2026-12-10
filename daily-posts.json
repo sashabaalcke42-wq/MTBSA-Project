@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "topic": "promo-gear",
+   "type": "promo",
+   "kicker": "Gear guide",
+   "title": "Gear that's worth it",
+   "body": "The gear that's worth buying, with prices from local shops checked every day.",
+   "caption": "Not sure what gear to buy? 🛒\n\nOur gear guide covers what's worth buying, with prices from SA shops that we check every day.\n\n🔗 mtbsa.com.au/gear (link in bio)\n\n#mtbsa #mountainbike #mtb #adelaide #southaustralia #adelaidehills #mtblife",
+   "date": "2026-12-11",
+   "id": "daily-2026-12-11"
+  },
+  {
    "topic": "weekend-weather",
    "type": "list",
    "kicker": "Weekend riding weather",
