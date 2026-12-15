@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "topic": "hot",
+   "type": "promo",
+   "kicker": "Weather · today",
+   "title": "35° in the hills today",
+   "body": "If you're riding, go at first light, take more water than you think, and keep an eye out for snakes on the trail.",
+   "caption": "🥵 About 35° in the Adelaide Hills today.\n\nDawn patrol kind of day. Ride early, drink lots and watch for snakes.\n\nTrails, races and race day weather: mtbsa.com.au (link in bio)\n\n#mtbsa #mountainbike #mtb #adelaide #southaustralia #adelaidehills #mtblife",
+   "date": "2026-12-16",
+   "id": "daily-2026-12-16"
+  },
+  {
    "topic": "tip-summer",
    "type": "promo",
    "kicker": "Summer riding tip",
