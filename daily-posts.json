@@ -1,6 +1,30 @@
 {
  "posts": [
   {
+   "topic": "weekend-weather",
+   "type": "list",
+   "kicker": "Weekend riding weather",
+   "title": "How's the weekend looking?",
+   "items": [
+    {
+     "date": "Sat 19 Dec",
+     "name": "Sunny, 25°",
+     "where": "dry · wind up to 20 km/h",
+     "level": ""
+    },
+    {
+     "date": "Sun 20 Dec",
+     "name": "Sunny, 30°",
+     "where": "dry · wind up to 17 km/h",
+     "level": ""
+    }
+   ],
+   "more": 0,
+   "caption": "Adelaide Hills weekend forecast 🌤️\n\nSaturday: sunny, 25°, dry\nSunday: sunny, 30°, dry\n\nPrime riding weather. Tag who you're riding with!\n\nWhere to ride near Adelaide: mtbsa.com.au/where-to-ride (link in bio)\n\n#mtbsa #mountainbike #mtb #adelaide #southaustralia #adelaidehills #mtblife",
+   "date": "2026-12-18",
+   "id": "daily-2026-12-18"
+  },
+  {
    "topic": "promo-groups",
    "type": "promo",
    "kicker": "Ride with others",
