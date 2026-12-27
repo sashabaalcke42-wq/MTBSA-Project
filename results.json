@@ -1,30 +1,12 @@
 {
- "generated": "2026-12-27T08:01:08+10:30",
- "generated_text": "Sunday 27 December 2026, 8:01 AM",
+ "generated": "2026-12-28T08:01:08+10:30",
+ "generated_text": "Monday 28 December 2026, 8:01 AM",
  "checked": {
   "links": 82,
   "blocked": 3,
   "races": 29,
   "gear": 20
  },
- "suggestions": [
-  {
-   "id": "link_broken-18d7c0e883f8",
-   "kind": "link_broken",
-   "group": "links",
-   "title": "Broken link: https://www.adrenaline.com.au/en/adelaide/mountain-biking-adelaide-mountain-bike-core-skills-course-",
-   "detail": "It didn't work today (error 405). It's used in shops-and-skills.html. Paste a working link to swap it in, or Dismiss if it's just having a bad day.",
-   "url": "https://www.adrenaline.com.au/en/adelaide/mountain-biking-adelaide-mountain-bike-core-skills-course-",
-   "change": {
-    "op": "replace_text",
-    "files": [
-     "shops-and-skills.html"
-    ],
-    "from": "https://www.adrenaline.com.au/en/adelaide/mountain-biking-adelaide-mountain-bike-core-skills-course-",
-    "to": "",
-    "ask": "url"
-   }
-  }
- ],
+ "suggestions": [],
  "auto_fixed": []
 }
